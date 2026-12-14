@@ -1,6 +1,6 @@
 if not game:IsLoaded() then
-    game.Loaded:Wait();
-end;
+    game.Loaded:Wait()
+end
 
 do
     local loading_waited = 0;
