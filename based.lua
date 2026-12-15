@@ -1,13 +1,3 @@
-local HWID = game:GetService("RbxAnalyticsService"):GetClientId()
-
-local Whitelist = {
-    ["6B7DC8CE-4389-4E15-80A8-D6BE1D9EA169"] = true,
-}
-
-if not Whitelist[HWID] then
-    return
-end
-
 if not game:IsLoaded() then
     game.Loaded:Wait()
 end
